@@ -36,6 +36,9 @@ export interface Config {
 		// changed sections with the next prompt as a <system-reminder> instead of importing
 		// the whole conversation again (#310). Off by default.
 		appendChangedInstructions?: boolean;
+		// Append one fixed sentence telling the model that pi's tools are called by their
+		// `mcp__custom-tools__` names (#293). Off by default.
+		toolNamePrefixNote?: boolean;
 	};
 }
 
