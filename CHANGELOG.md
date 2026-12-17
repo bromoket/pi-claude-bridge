@@ -7,6 +7,7 @@
 - **Add: `provider.disableAllHooks` (#269, #317)** — Stops Claude Code from running your `~/.claude/settings.json` and plugin hooks inside bridge turns, for setups where a pi extension runs them instead. Thanks @novarii and @voiji.
 - **Add: `provider.userSettings: false` skips `~/.claude/settings.json` (#252)** — Claude Code then runs bridge turns without the user's hooks, plugins, `env` and `apiKeyHelper`; defaults to `true` for backward compatibility. Thanks @Nyuuk.
 - **Add: `provider.appendChangedInstructions` keeps the session when pi's prompt sections change (#310)** — The changed sections go with the next prompt as a `<system-reminder>` instead of a full import, so the conversation stays cached. Off by default; tool, model and preset changes still import.
+- **Opt-in: name pi's tools the way Claude Code accepts them (#293)** — With `provider.toolNamePrefixNote` on, one fixed sentence after pi's prompt says its tools are called `mcp__custom-tools__<name>`, so a model following pi's bare tool names doesn't lose a round trip to "No such tool available".
 
 ## 0.13.3 — 2026-12-09
 
